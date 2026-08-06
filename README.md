@@ -1,45 +1,36 @@
-<h1 align="center">👋 Olá, eu sou o Marcel!</h1>
-<p align="center">Desenvolvedor Back-end • Python | FastAPI | Banco de Dados | APIs</p>
+# Olá, eu sou o Marcel 👋
+
+Formado em Análise e Desenvolvimento de Sistemas, migrando de uma trajetória em administração, RH e operações para **Engenharia de Dados**.
+
+Antes de dados, trabalhei em áreas que exigiam organização de processos, precisão e trabalho constante com informação estruturada — hoje aplico essa mesma disciplina construindo pipelines de dados.
 
 ---
 
-## 🧠 Sobre mim
+## 🔭 Em que estou trabalhando agora
 
-Sou desenvolvedor com foco em **Back-end**, apaixonado por criar APIs eficientes, escaláveis e bem estruturadas.  
-Valorizo boas práticas, código limpo e aprendizado constante.
+Seguindo uma trilha estruturada de estudos em Engenharia de Dados, com foco em aprender construindo — cada tópico vira um projeto prático antes de eu considerar "aprendido".
 
-Atualmente meu foco principal é:
+**Estágio atual:** Python — fundamentos e projetos práticos
+📁 Repositório: [https://github.com/Marcel-Assis/Engenharia-Dados-Autodidata] *(ajuste o link para o seu repositório de Python)*
 
-- 🐍 Domínio completo do ecossistema **Python**
-- ⚡ Desenvolvimento de **APIs robustas** com FastAPI
-- 🗄️ Modelagem e integração com bancos SQL (SQLite e PostgreSQL)
-- 🧪 Testes, arquitetura, versionamento e organização de código
+## 🧰 Stack em construção
 
----
+`Python` `SQL` `Git/GitHub` `Airflow` `Apache Spark` `Data Warehouse` `ETL`
 
-## 🚀 Tecnologias que utilizo
+## 📌 Como eu estudo
 
-<p align="left">
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
-</p>
+- Implemento antes de ver a solução pronta
+- Refaço projetos anteriores sem consultar anotações, pra testar fixação real
+- Documento erros e decisões técnicas, não só o resultado final
+
+## 📫 Contato
+
+- LinkedIn: [seu link aqui]
+- Aberto a oportunidades como Data Engineer Júnior/Estagiário
 
 ---
 
-## 📊 Estatísticas
-
-<div align="left">
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Marcel-Assis&layout=compact&theme=tokyonight&langs_count=6)
-
-</div>
+<sub>Este perfil é atualizado conforme avanço na trilha — projetos concluídos ficam documentados nos repositórios abaixo.</sub>
 
 ---
 
