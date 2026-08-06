@@ -24,7 +24,7 @@ Seguindo uma trilha estruturada de estudos em Engenharia de Dados, com foco em a
 ## 📬 Contato
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/marcel-assis-106056238/">
+  <a href="https://www.linkedin.com/in/marcel-assis-7882221a2/">
     <img height="32" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="mailto:marcel.hrzn@gmail.com">
