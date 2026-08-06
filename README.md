@@ -11,7 +11,7 @@ Antes de dados, trabalhei em áreas que exigiam organização de processos, prec
 Seguindo uma trilha estruturada de estudos em Engenharia de Dados, com foco em aprender construindo — cada tópico vira um projeto prático antes de eu considerar "aprendido".
 
 **Estágio atual:** Python — fundamentos e projetos práticos
-📁 Repositório: [https://github.com/Marcel-Assis/Engenharia-Dados-Autodidata] *(ajuste o link para o seu repositório de Python)*
+📁 Repositório: Engenharia de Dados Autodidata[https://github.com/Marcel-Assis/Engenharia-Dados-Autodidata]
 
 ## 🧰 Stack em construção
 
